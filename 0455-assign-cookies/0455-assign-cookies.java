@@ -1,5 +1,4 @@
 import java.util.Arrays;
-
 class Solution {
     public int findContentChildren(int[] g, int[] s) {
         Arrays.sort(g);
@@ -12,13 +11,11 @@ class Solution {
             while (j < s.length && s[j] < g[i]) {
                 j++;
             }
-
             if (j < s.length) {
                 count++;
                 j++;
             }
         }
-
         return count;
     }
 }
