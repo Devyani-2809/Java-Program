@@ -6,11 +6,13 @@ Daily-Practice
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
 | [0506-relative-ranks](https://github.com/Devyani-2809/Java-Program/tree/main/0506-relative-ranks/) | Easy |
 | [0733-flood-fill](https://github.com/Devyani-2809/Java-Program/tree/main/0733-flood-fill/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
 | [0506-relative-ranks](https://github.com/Devyani-2809/Java-Program/tree/main/0506-relative-ranks/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -48,4 +50,16 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
 <!---LeetCode Topics End-->
