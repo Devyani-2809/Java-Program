@@ -33,6 +33,7 @@ Daily-Practice
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Devyani-2809/Java-Program/tree/main/0141-linked-list-cycle/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/Devyani-2809/Java-Program/tree/main/0203-remove-linked-list-elements/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -41,6 +42,7 @@ Daily-Practice
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Devyani-2809/Java-Program/tree/main/0141-linked-list-cycle/) | Easy |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -53,6 +55,7 @@ Daily-Practice
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Devyani-2809/Java-Program/tree/main/0141-linked-list-cycle/) | Easy |
 | [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -62,4 +65,8 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
+## Floyd's Cycle Finding Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0141-linked-list-cycle](https://github.com/Devyani-2809/Java-Program/tree/main/0141-linked-list-cycle/) | Easy |
 <!---LeetCode Topics End-->
