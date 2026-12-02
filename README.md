@@ -33,6 +33,7 @@ Daily-Practice
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Devyani-2809/Java-Program/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0141-linked-list-cycle](https://github.com/Devyani-2809/Java-Program/tree/main/0141-linked-list-cycle/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/Devyani-2809/Java-Program/tree/main/0203-remove-linked-list-elements/) | Easy |
 ## Recursion
