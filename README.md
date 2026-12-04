@@ -50,6 +50,7 @@ Daily-Practice
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
@@ -77,4 +78,12 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0561-array-partition](https://github.com/Devyani-2809/Java-Program/tree/main/0561-array-partition/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 <!---LeetCode Topics End-->
