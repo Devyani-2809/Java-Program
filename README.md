@@ -61,6 +61,7 @@ Daily-Practice
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Devyani-2809/Java-Program/tree/main/0141-linked-list-cycle/) | Easy |
 | [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
+| [0541-reverse-string-ii](https://github.com/Devyani-2809/Java-Program/tree/main/0541-reverse-string-ii/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,6 +83,7 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [0541-reverse-string-ii](https://github.com/Devyani-2809/Java-Program/tree/main/0541-reverse-string-ii/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
