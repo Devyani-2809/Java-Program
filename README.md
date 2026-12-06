@@ -9,6 +9,7 @@ Daily-Practice
 | [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
 | [0506-relative-ranks](https://github.com/Devyani-2809/Java-Program/tree/main/0506-relative-ranks/) | Easy |
 | [0561-array-partition](https://github.com/Devyani-2809/Java-Program/tree/main/0561-array-partition/) | Easy |
+| [0724-find-pivot-index](https://github.com/Devyani-2809/Java-Program/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Devyani-2809/Java-Program/tree/main/0733-flood-fill/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -88,4 +89,8 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0724-find-pivot-index](https://github.com/Devyani-2809/Java-Program/tree/main/0724-find-pivot-index/) | Easy |
 <!---LeetCode Topics End-->
