@@ -56,6 +56,7 @@ Daily-Practice
 | [0258-add-digits](https://github.com/Devyani-2809/Java-Program/tree/main/0258-add-digits/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
+| [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -109,4 +110,17 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Devyani-2809/Java-Program/tree/main/0258-add-digits/) | Easy |
+| [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
+## Enumeration
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
+## Prime Factorization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
+## Sieve Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
 <!---LeetCode Topics End-->
