@@ -58,6 +58,7 @@ Daily-Practice
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
 | [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/Devyani-2809/Java-Program/tree/main/2427-number-of-common-factors/) | Easy |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/Devyani-2809/Java-Program/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -113,6 +114,7 @@ Daily-Practice
 | [0258-add-digits](https://github.com/Devyani-2809/Java-Program/tree/main/0258-add-digits/) | Easy |
 | [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/Devyani-2809/Java-Program/tree/main/2427-number-of-common-factors/) | Easy |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/Devyani-2809/Java-Program/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
