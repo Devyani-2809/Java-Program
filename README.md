@@ -11,6 +11,7 @@ Daily-Practice
 | [0561-array-partition](https://github.com/Devyani-2809/Java-Program/tree/main/0561-array-partition/) | Easy |
 | [0724-find-pivot-index](https://github.com/Devyani-2809/Java-Program/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Devyani-2809/Java-Program/tree/main/0733-flood-fill/) | Easy |
+| [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Devyani-2809/Java-Program/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -51,6 +52,7 @@ Daily-Practice
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/Devyani-2809/Java-Program/tree/main/0141-linked-list-cycle/) | Easy |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
+| [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -59,12 +61,14 @@ Daily-Practice
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
 | [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/Devyani-2809/Java-Program/tree/main/2427-number-of-common-factors/) | Easy |
+| [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Devyani-2809/Java-Program/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Devyani-2809/Java-Program/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
+| [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -116,6 +120,7 @@ Daily-Practice
 | [0258-add-digits](https://github.com/Devyani-2809/Java-Program/tree/main/0258-add-digits/) | Easy |
 | [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/Devyani-2809/Java-Program/tree/main/2427-number-of-common-factors/) | Easy |
+| [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Devyani-2809/Java-Program/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Devyani-2809/Java-Program/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Enumeration
