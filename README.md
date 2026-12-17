@@ -13,6 +13,7 @@ Daily-Practice
 | [0724-find-pivot-index](https://github.com/Devyani-2809/Java-Program/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Devyani-2809/Java-Program/tree/main/0733-flood-fill/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1588-sum-of-all-odd-length-subarrays](https://github.com/Devyani-2809/Java-Program/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Devyani-2809/Java-Program/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Sorting
@@ -69,6 +70,7 @@ Daily-Practice
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1588-sum-of-all-odd-length-subarrays](https://github.com/Devyani-2809/Java-Program/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/Devyani-2809/Java-Program/tree/main/2427-number-of-common-factors/) | Easy |
 | [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
@@ -120,6 +122,7 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/Devyani-2809/Java-Program/tree/main/0724-find-pivot-index/) | Easy |
+| [1588-sum-of-all-odd-length-subarrays](https://github.com/Devyani-2809/Java-Program/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
