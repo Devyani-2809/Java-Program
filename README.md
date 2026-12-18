@@ -114,6 +114,7 @@ Daily-Practice
 | [0383-ransom-note](https://github.com/Devyani-2809/Java-Program/tree/main/0383-ransom-note/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0541-reverse-string-ii](https://github.com/Devyani-2809/Java-Program/tree/main/0541-reverse-string-ii/) | Easy |
+| [1544-make-the-string-great](https://github.com/Devyani-2809/Java-Program/tree/main/1544-make-the-string-great/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -128,6 +129,7 @@ Daily-Practice
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Devyani-2809/Java-Program/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Devyani-2809/Java-Program/tree/main/0234-palindrome-linked-list/) | Easy |
+| [1544-make-the-string-great](https://github.com/Devyani-2809/Java-Program/tree/main/1544-make-the-string-great/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
