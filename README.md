@@ -9,6 +9,7 @@ Daily-Practice
 | [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
 | [0506-relative-ranks](https://github.com/Devyani-2809/Java-Program/tree/main/0506-relative-ranks/) | Easy |
 | [0561-array-partition](https://github.com/Devyani-2809/Java-Program/tree/main/0561-array-partition/) | Easy |
+| [0705-design-hashset](https://github.com/Devyani-2809/Java-Program/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
 | [0724-find-pivot-index](https://github.com/Devyani-2809/Java-Program/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Devyani-2809/Java-Program/tree/main/0733-flood-fill/) | Easy |
@@ -47,6 +48,7 @@ Daily-Practice
 | [0160-intersection-of-two-linked-lists](https://github.com/Devyani-2809/Java-Program/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/Devyani-2809/Java-Program/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Devyani-2809/Java-Program/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0705-design-hashset](https://github.com/Devyani-2809/Java-Program/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -59,6 +61,7 @@ Daily-Practice
 | [0141-linked-list-cycle](https://github.com/Devyani-2809/Java-Program/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/Devyani-2809/Java-Program/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0383-ransom-note](https://github.com/Devyani-2809/Java-Program/tree/main/0383-ransom-note/) | Easy |
+| [0705-design-hashset](https://github.com/Devyani-2809/Java-Program/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -172,10 +175,12 @@ Daily-Practice
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0705-design-hashset](https://github.com/Devyani-2809/Java-Program/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0705-design-hashset](https://github.com/Devyani-2809/Java-Program/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
