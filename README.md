@@ -10,6 +10,7 @@ Daily-Practice
 | [0506-relative-ranks](https://github.com/Devyani-2809/Java-Program/tree/main/0506-relative-ranks/) | Easy |
 | [0561-array-partition](https://github.com/Devyani-2809/Java-Program/tree/main/0561-array-partition/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Devyani-2809/Java-Program/tree/main/0594-longest-harmonious-subsequence/) | Easy |
+| [0628-maximum-product-of-three-numbers](https://github.com/Devyani-2809/Java-Program/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0705-design-hashset](https://github.com/Devyani-2809/Java-Program/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
 | [0724-find-pivot-index](https://github.com/Devyani-2809/Java-Program/tree/main/0724-find-pivot-index/) | Easy |
@@ -25,6 +26,7 @@ Daily-Practice
 | [0506-relative-ranks](https://github.com/Devyani-2809/Java-Program/tree/main/0506-relative-ranks/) | Easy |
 | [0561-array-partition](https://github.com/Devyani-2809/Java-Program/tree/main/0561-array-partition/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Devyani-2809/Java-Program/tree/main/0594-longest-harmonious-subsequence/) | Easy |
+| [0628-maximum-product-of-three-numbers](https://github.com/Devyani-2809/Java-Program/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -76,6 +78,7 @@ Daily-Practice
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Devyani-2809/Java-Program/tree/main/0258-add-digits/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
+| [0628-maximum-product-of-three-numbers](https://github.com/Devyani-2809/Java-Program/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Devyani-2809/Java-Program/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
