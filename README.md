@@ -86,6 +86,7 @@ Daily-Practice
 | [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/Devyani-2809/Java-Program/tree/main/2427-number-of-common-factors/) | Easy |
 | [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Devyani-2809/Java-Program/tree/main/3222-find-the-winning-player-in-coin-game/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Devyani-2809/Java-Program/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Devyani-2809/Java-Program/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 ## Counting
@@ -147,6 +148,7 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Devyani-2809/Java-Program/tree/main/0258-add-digits/) | Easy |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Devyani-2809/Java-Program/tree/main/3222-find-the-winning-player-in-coin-game/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -215,6 +217,7 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1025-divisor-game](https://github.com/Devyani-2809/Java-Program/tree/main/1025-divisor-game/) | Easy |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/Devyani-2809/Java-Program/tree/main/3222-find-the-winning-player-in-coin-game/) | Easy |
 ## Impartial Game
 | Problem Name | Difficulty |
 | ------- | ------- |
