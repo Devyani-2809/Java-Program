@@ -17,6 +17,7 @@ Daily-Practice
 | [0733-flood-fill](https://github.com/Devyani-2809/Java-Program/tree/main/0733-flood-fill/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Devyani-2809/Java-Program/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/Devyani-2809/Java-Program/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Devyani-2809/Java-Program/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Sorting
@@ -144,10 +145,12 @@ Daily-Practice
 | [0094-binary-tree-inorder-traversal](https://github.com/Devyani-2809/Java-Program/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Devyani-2809/Java-Program/tree/main/0234-palindrome-linked-list/) | Easy |
 | [1544-make-the-string-great](https://github.com/Devyani-2809/Java-Program/tree/main/1544-make-the-string-great/) | Easy |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/Devyani-2809/Java-Program/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Devyani-2809/Java-Program/tree/main/0258-add-digits/) | Easy |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/Devyani-2809/Java-Program/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/Devyani-2809/Java-Program/tree/main/3222-find-the-winning-player-in-coin-game/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
@@ -222,4 +225,8 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1025-divisor-game](https://github.com/Devyani-2809/Java-Program/tree/main/1025-divisor-game/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/Devyani-2809/Java-Program/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 <!---LeetCode Topics End-->
