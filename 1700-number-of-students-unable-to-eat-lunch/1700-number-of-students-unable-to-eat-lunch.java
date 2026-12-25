@@ -4,7 +4,6 @@ class Solution {
         int count0 = 0;
         int count1 = 0;
 
-        // Count students who prefer 0 and 1
         for (int student : students) {
             if (student == 0) {
                 count0++;
@@ -13,7 +12,7 @@ class Solution {
             }
         }
 
-        // Process sandwiches
+       
         for (int sandwich : sandwiches) {
             
             if (sandwich == 0) {
