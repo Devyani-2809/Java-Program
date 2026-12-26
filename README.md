@@ -16,6 +16,7 @@ Daily-Practice
 | [0724-find-pivot-index](https://github.com/Devyani-2809/Java-Program/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Devyani-2809/Java-Program/tree/main/0733-flood-fill/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1534-count-good-triplets](https://github.com/Devyani-2809/Java-Program/tree/main/1534-count-good-triplets/) | Easy |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/Devyani-2809/Java-Program/tree/main/1588-sum-of-all-odd-length-subarrays/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Devyani-2809/Java-Program/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
@@ -164,6 +165,7 @@ Daily-Practice
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1534-count-good-triplets](https://github.com/Devyani-2809/Java-Program/tree/main/1534-count-good-triplets/) | Easy |
 | [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/Devyani-2809/Java-Program/tree/main/2427-number-of-common-factors/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Devyani-2809/Java-Program/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
