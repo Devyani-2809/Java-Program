@@ -147,6 +147,7 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Devyani-2809/Java-Program/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+| [0225-implement-stack-using-queues](https://github.com/Devyani-2809/Java-Program/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Devyani-2809/Java-Program/tree/main/0234-palindrome-linked-list/) | Easy |
 | [1544-make-the-string-great](https://github.com/Devyani-2809/Java-Program/tree/main/1544-make-the-string-great/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Devyani-2809/Java-Program/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
@@ -196,6 +197,7 @@ Daily-Practice
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Devyani-2809/Java-Program/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0705-design-hashset](https://github.com/Devyani-2809/Java-Program/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
 ## Hash Function
@@ -233,5 +235,6 @@ Daily-Practice
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Devyani-2809/Java-Program/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Devyani-2809/Java-Program/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 <!---LeetCode Topics End-->
