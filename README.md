@@ -15,6 +15,7 @@ Daily-Practice
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
 | [0724-find-pivot-index](https://github.com/Devyani-2809/Java-Program/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Devyani-2809/Java-Program/tree/main/0733-flood-fill/) | Easy |
+| [0821-shortest-distance-to-a-character](https://github.com/Devyani-2809/Java-Program/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1534-count-good-triplets](https://github.com/Devyani-2809/Java-Program/tree/main/1534-count-good-triplets/) | Easy |
@@ -110,6 +111,7 @@ Daily-Practice
 | [0234-palindrome-linked-list](https://github.com/Devyani-2809/Java-Program/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
 | [0541-reverse-string-ii](https://github.com/Devyani-2809/Java-Program/tree/main/0541-reverse-string-ii/) | Easy |
+| [0821-shortest-distance-to-a-character](https://github.com/Devyani-2809/Java-Program/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -133,6 +135,7 @@ Daily-Practice
 | [0383-ransom-note](https://github.com/Devyani-2809/Java-Program/tree/main/0383-ransom-note/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0541-reverse-string-ii](https://github.com/Devyani-2809/Java-Program/tree/main/0541-reverse-string-ii/) | Easy |
+| [0821-shortest-distance-to-a-character](https://github.com/Devyani-2809/Java-Program/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [1544-make-the-string-great](https://github.com/Devyani-2809/Java-Program/tree/main/1544-make-the-string-great/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
