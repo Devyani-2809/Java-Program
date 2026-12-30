@@ -60,6 +60,7 @@ Daily-Practice
 | [0234-palindrome-linked-list](https://github.com/Devyani-2809/Java-Program/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0705-design-hashset](https://github.com/Devyani-2809/Java-Program/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/Devyani-2809/Java-Program/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -112,6 +113,7 @@ Daily-Practice
 | [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
 | [0541-reverse-string-ii](https://github.com/Devyani-2809/Java-Program/tree/main/0541-reverse-string-ii/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/Devyani-2809/Java-Program/tree/main/0821-shortest-distance-to-a-character/) | Easy |
+| [0876-middle-of-the-linked-list](https://github.com/Devyani-2809/Java-Program/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
