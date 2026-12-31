@@ -16,6 +16,7 @@ Daily-Practice
 | [0724-find-pivot-index](https://github.com/Devyani-2809/Java-Program/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Devyani-2809/Java-Program/tree/main/0733-flood-fill/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/Devyani-2809/Java-Program/tree/main/0821-shortest-distance-to-a-character/) | Easy |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Devyani-2809/Java-Program/tree/main/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1534-count-good-triplets](https://github.com/Devyani-2809/Java-Program/tree/main/1534-count-good-triplets/) | Easy |
@@ -75,6 +76,7 @@ Daily-Practice
 | [0594-longest-harmonious-subsequence](https://github.com/Devyani-2809/Java-Program/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0705-design-hashset](https://github.com/Devyani-2809/Java-Program/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Devyani-2809/Java-Program/tree/main/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -85,6 +87,7 @@ Daily-Practice
 | [0258-add-digits](https://github.com/Devyani-2809/Java-Program/tree/main/0258-add-digits/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Devyani-2809/Java-Program/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Devyani-2809/Java-Program/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Devyani-2809/Java-Program/tree/main/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [1025-divisor-game](https://github.com/Devyani-2809/Java-Program/tree/main/1025-divisor-game/) | Easy |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -100,6 +103,7 @@ Daily-Practice
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/Devyani-2809/Java-Program/tree/main/0383-ransom-note/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Devyani-2809/Java-Program/tree/main/0594-longest-harmonious-subsequence/) | Easy |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Devyani-2809/Java-Program/tree/main/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [1128-number-of-equivalent-domino-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1128-number-of-equivalent-domino-pairs/) | Easy |
 | [1399-count-largest-group](https://github.com/Devyani-2809/Java-Program/tree/main/1399-count-largest-group/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -166,6 +170,7 @@ Daily-Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0258-add-digits](https://github.com/Devyani-2809/Java-Program/tree/main/0258-add-digits/) | Easy |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Devyani-2809/Java-Program/tree/main/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [1952-three-divisors](https://github.com/Devyani-2809/Java-Program/tree/main/1952-three-divisors/) | Easy |
 | [2427-number-of-common-factors](https://github.com/Devyani-2809/Java-Program/tree/main/2427-number-of-common-factors/) | Easy |
 | [2748-number-of-beautiful-pairs](https://github.com/Devyani-2809/Java-Program/tree/main/2748-number-of-beautiful-pairs/) | Easy |
@@ -189,10 +194,12 @@ Daily-Practice
 ## Euclidean Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Devyani-2809/Java-Program/tree/main/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [2427-number-of-common-factors](https://github.com/Devyani-2809/Java-Program/tree/main/2427-number-of-common-factors/) | Easy |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Devyani-2809/Java-Program/tree/main/0914-x-of-a-kind-in-a-deck-of-cards/) | Easy |
 | [2427-number-of-common-factors](https://github.com/Devyani-2809/Java-Program/tree/main/2427-number-of-common-factors/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
