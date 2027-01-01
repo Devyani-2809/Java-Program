@@ -10,6 +10,7 @@ Daily-Practice
 | [0506-relative-ranks](https://github.com/Devyani-2809/Java-Program/tree/main/0506-relative-ranks/) | Easy |
 | [0561-array-partition](https://github.com/Devyani-2809/Java-Program/tree/main/0561-array-partition/) | Easy |
 | [0594-longest-harmonious-subsequence](https://github.com/Devyani-2809/Java-Program/tree/main/0594-longest-harmonious-subsequence/) | Easy |
+| [0605-can-place-flowers](https://github.com/Devyani-2809/Java-Program/tree/main/0605-can-place-flowers/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/Devyani-2809/Java-Program/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0705-design-hashset](https://github.com/Devyani-2809/Java-Program/tree/main/0705-design-hashset/) | Easy |
 | [0706-design-hashmap](https://github.com/Devyani-2809/Java-Program/tree/main/0706-design-hashmap/) | Easy |
@@ -123,6 +124,7 @@ Daily-Practice
 | ------- | ------- |
 | [0455-assign-cookies](https://github.com/Devyani-2809/Java-Program/tree/main/0455-assign-cookies/) | Easy |
 | [0561-array-partition](https://github.com/Devyani-2809/Java-Program/tree/main/0561-array-partition/) | Easy |
+| [0605-can-place-flowers](https://github.com/Devyani-2809/Java-Program/tree/main/0605-can-place-flowers/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
